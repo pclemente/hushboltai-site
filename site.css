@@ -43,6 +43,18 @@ summary:hover{color:#30502d}
 blockquote{margin:0;padding:.03rem 0 .03rem .9rem;border-left:3px solid #749358}
 blockquote p{margin:0;font-size:1.05rem}
 .example>a{display:inline-flex;min-height:44px;align-items:center;gap:.3rem;font-size:.88rem;font-weight:650}
+.checklist-demo{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);grid-template-areas:"heading player" "transcript player";gap:0 clamp(1.6rem,6vw,5rem);align-content:center;margin:clamp(2.5rem,6vw,4.7rem) auto}
+.demo-heading{grid-area:heading;align-self:end}.demo-heading .eyebrow{margin-bottom:.6rem}
+.demo-player{grid-area:player;align-self:center;width:min(100%,360px);justify-self:center}
+.demo-player video{display:block;width:100%;height:auto;aspect-ratio:4/5;background:var(--ink);border-radius:1rem}
+.demo-player video:focus-visible{outline:3px solid #7440ba;outline-offset:4px}
+.demo-player .jump{font-size:.9rem}
+.demo-transcript{grid-area:transcript;max-width:58ch;align-self:start}
+.demo-transcript h3{margin:.25rem 0 .8rem}.demo-transcript dl{margin:0}
+.demo-transcript dt{margin:.75rem 0 .15rem;font-weight:650}.demo-transcript dd{margin:0}
+.demo-transcript ul{margin:.35rem 0 .9rem;padding:0;list-style:none}.demo-transcript li span{color:#345331}
+.demo-transcript dd:last-child{color:var(--muted);font-size:.94rem}
+@media(max-width:700px){.checklist-demo{grid-template-columns:minmax(0,1fr);grid-template-areas:"heading" "player" "transcript";row-gap:.65rem}.demo-player{justify-self:start}}
 .info,.screens{margin:clamp(2.5rem,6vw,4.7rem) 0}
 .facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem;margin-top:1.3rem}
 .facts>div{border-top:1px solid var(--line);padding:1rem 0 0}
